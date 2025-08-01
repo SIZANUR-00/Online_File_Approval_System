@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>আবেদন করুন</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>নতুন ফাইল আবেদন</h2>
+    <form action="backend/submit_file.php" method="POST" enctype="multipart/form-data">
+      <label for="title">শিরোনাম</label>
+      <input type="text" id="title" name="title" required>
+
+      <label for="description">বর্ণনা</label>
+      <textarea id="description" name="description" required></textarea>
+
+      <label for="department">বিভাগ</label>
+      <input type="text" id="department" name="department" required>
+
+      <label for="file">ফাইল আপলোড</label>
+      <input type="file" id="file" name="file" required>
+
+      <button type="submit">জমা দিন</button>
+    </form>
+  </div>
+</body>
+</html>

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>রেজিস্টার - ফাইল অ্যাপ্রুভাল সিস্টেম</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>ইউজার রেজিস্টার</h2>
+    <form action="backend/register.php" method="POST">
+      <label for="name">নাম</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">ইমেইল</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="password">পাসওয়ার্ড</label>
+      <input type="password" id="password" name="password" required>
+
+      <button type="submit">রেজিস্টার</button>
+    </form>
+  </div>
+</body>
+</html>

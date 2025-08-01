@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>File Movement & Approval System</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter&display=swap" rel="stylesheet">
+
+</head>
+<body>
+  <header>
+    <div class="navbar">
+      <h1 class="logo">📂 File Approval System</h1>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="apply.html">Apply</a>
+        <a href="tracking.html">Tracking</a>
+        <a href="status.html">Status</a>
+        <a href="login.html">Login</a>
+        <a href="register.html" class="btn">Register</a>
+        <select class="language-toggle" onchange="location = this.value;">
+          <option value="index.html" selected>🇬🇧 English</option>
+          <option value="index_bn.html">🇧🇩 বাংলা</option>
+        </select>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h2>Welcome to the Online File Approval System</h2>
+      <p>Submit files by department and track approval across multi-level officers.</p>
+      <a href="apply.html" class="hero-btn">Start Application</a>
+    </div>
+  </section>
+
+  <section class="notice-section">
+    <h3>🛎️ Notification Board</h3>
+    <div class="notice-box">
+      <ul>
+        <li>📢 Server maintenance scheduled on August 3.</li>
+        <li>🕘 New officer roles have been added.</li>
+        <li>📎 Bulk Approve Feature is now active!</li>
+        <!-- Future dynamic notices via PHP or DB -->
+      </ul>
+    </div>
+  </section>
+
+  <section class="features">
+    <div class="card">
+      <h4>✅ Apply</h4>
+      <p>Submit a new file and choose the relevant department.</p>
+      <a href="apply.html" class="btn-link">Apply Now</a>
+    </div>
+    <div class="card">
+      <h4>🔍 Check Status</h4>
+      <p>View the current status of your submitted files.</p>
+      <a href="status.html" class="btn-link">Check Status</a>
+    </div>
+    <div class="card">
+      <h4>📍 Tracking</h4>
+      <p>Track progress using your application ID.</p>
+      <a href="tracking.html" class="btn-link">Track Now</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 File Approval System | Developed by THUNDER-BOND</p>
+  </footer>
+</body>
+</html>
