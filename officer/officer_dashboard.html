@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Officer Dashboard</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter&display=swap" rel="stylesheet">
+  <style>
+    /* Same CSS as employee_dashboard (shared design) */
+    * {
+      margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif;
+    }
+    body {
+      background-color: #f9f9f9; color: #333; line-height: 1.6;
+    }
+    header {
+      background-color: #0057a4; color: white;
+      padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap;
+    }
+    .logo { font-size: 1.6rem; font-weight: bold; }
+    nav a {
+      color: white; text-decoration: none; margin-left: 1rem; font-size: 0.95rem;
+    }
+    nav a.btn {
+      background-color: #ffce00; color: black; padding: 0.4rem 0.9rem; border-radius: 5px;
+    }
+    .dashboard-hero {
+      background-color: #e9f0f7; text-align: center; padding: 3rem 1rem;
+    }
+    .dashboard-hero h2 { font-size: 2rem; margin-bottom: 1rem; }
+    .dashboard-hero p { font-size: 1.1rem; margin-bottom: 1.5rem; }
+    .dashboard-cards {
+      display: flex; justify-content: center; flex-wrap: wrap; padding: 2rem 1rem;
+    }
+    .card {
+      background-color: #fff; width: 280px; margin: 1rem; padding: 1.5rem;
+      border-radius: 10px; text-align: center; box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    }
+    .card h3 { margin-bottom: 1rem; color: #0057a4; }
+    .card p { margin-bottom: 1rem; }
+    .btn-link {
+      background-color: #0057a4; color: white; padding: 0.5rem 1rem;
+      text-decoration: none; border-radius: 5px; font-weight: 500;
+    }
+    footer {
+      background-color: #0057a4; color: white; text-align: center; padding: 1rem; margin-top: 3rem;
+    }
+    @media (max-width: 768px) {
+      header, .dashboard-cards { flex-direction: column; align-items: flex-start; }
+      nav a { margin: 0.5rem 0; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">🛡️ Officer Dashboard</div>
+    <nav>
+      <a href="pending_files.html">Pending Files</a>
+      <a href="approved_files.html">Approved Files</a>
+      <a href="notifications.html">Notifications</a>
+      <a href="logout.php" class="btn">Logout</a>
+    </nav>
+  </header>
+
+  <section class="dashboard-hero">
+    <h2>Welcome, Officer</h2>
+    <p>You can review file submissions, approve or reject them, and track activity.</p>
+  </section>
+
+  <section class="dashboard-cards">
+    <div class="card">
+      <h3>📥 Pending Applications</h3>
+      <p>Review applications waiting for your approval.</p>
+      <a href="pending_files.html" class="btn-link">View Pending</a>
+    </div>
+
+    <div class="card">
+      <h3>✅ Approved Files</h3>
+      <p>View and manage the applications you've approved.</p>
+      <a href="approved_files.html" class="btn-link">See Approved</a>
+    </div>
+
+    <div class="card">
+      <h3>🔔 Notifications</h3>
+      <p>Get status updates and reminders.</p>
+      <a href="notifications.html" class="btn-link">Check Alerts</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 File Approval System | THUNDER-BOND</p>
+  </footer>
+</body>
+</html>

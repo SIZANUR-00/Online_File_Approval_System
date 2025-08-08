@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ফাইল এপ্রুভাল সিস্টেম</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter&display=swap" rel="stylesheet">
+
+    <style>
+    * {
+      margin: auto;
+      padding: auto;
+      box-sizing: border-box;
+      font-family: 'Inter', sans-serif;
+    }
+    body {
+      background-color: #f9f9f9;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* Navbar */
+    .navbar {
+      background-color: #0057a4;
+      color: #fff;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 2rem;
+      flex-wrap: wrap;
+    }
+    .navbar .logo {
+      font-size: 1.5rem;
+    }
+    .navbar nav a {
+      color: #fff;
+      text-decoration: none;
+      margin-left: 1rem;
+      font-size: 0.95rem;
+    }
+    .navbar nav a.log {
+      background-color:rgb(241, 228, 226);
+      color: #205c06;
+      padding: 0.4rem 0.9rem;
+      border-radius: 5px;
+    }
+    .navbar nav a.btn {
+      background-color: #ffce00;
+      color: #000;
+      padding: 0.4rem 0.9rem;
+      border-radius: 5px;
+    }
+    .navbar select.language-toggle {
+      background-color: rgb(155, 206, 237);
+      margin-left: 1rem;
+      padding: 0.3rem;
+      border-radius: 4px;
+      border: none;
+      font-size: 0.9rem;
+    }
+
+    /* Hero Section */
+    .hero {
+      background-color: #e9f0f7;
+      padding: 3rem 1rem;
+      text-align: center;
+    }
+    .hero-content h2 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+    }
+    .hero-content p {
+      font-size: 1.1rem;
+      margin-bottom: 1.5rem;
+    }
+    .hero-btn {
+      background-color: #0057a4;
+      color: #fff;
+      padding: 0.6rem 1.2rem;
+      border: none;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    /* Notice Section */
+    .notice-section {
+      background-color: #fff;
+      padding: 2rem;
+    }
+    .notice-section h3 {
+      margin-bottom: 1rem;
+    }
+    .notice-box ul {
+      list-style: none;
+    }
+    .notice-box ul li {
+      margin-bottom: 0.8rem;
+      background-color: #eef2f5;
+      padding: 0.6rem 1rem;
+      border-left: 4px solid #0057a4;
+    }
+
+    /* Features */
+    .features {
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+      padding: 2rem 1rem;
+    }
+    .card {
+      background-color: #fff;
+      width: 280px;
+      padding: 1.5rem;
+      margin: 1rem;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+      border-radius: 8px;
+      text-align: center;
+    }
+    .card h4 {
+      margin-bottom: 1rem;
+    }
+    .card p {
+      margin-bottom: 1rem;
+    }
+    .btn-link {
+      background-color: #0057a4;
+      color: #fff;
+      padding: 0.4rem 0.9rem;
+      text-decoration: none;
+      border-radius: 5px;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background-color: #0057a4;
+      color: #fff;
+      margin-top: 2rem;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .features {
+        flex-direction: column;
+        align-items: center;
+      }
+      .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .navbar nav a {
+        display: block;
+        margin: 0.3rem 0;
+      }
+    
+      
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="navbar">
+      <h1 class="logo">📂 ফাইল এপ্রুভাল সিস্টেম</h1>
+      <nav>
+        <a href="index_bn.html">হোম</a>
+        <a href="apply_bn.html">আবেদন করুন</a>
+        <a href="tracking_bn.html">ট্র্যাকিং</a>
+        <a href="status_bn.html">স্ট্যাটাস</a>
+        <a href="login_bn.html" class="log">লগইন</a>
+        <a href="register_bn.html" class="btn">রেজিস্টার</a>
+        <select class="language-toggle" onchange="location = this.value;">
+          <option value="/index.html">🇬🇧 English</option>
+          <option value="lang/index_bn.html" selected>🇧🇩 বাংলা</option>
+        </select>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h2>স্বাগতম অনলাইন ফাইল এপ্রুভাল সিস্টেমে</h2>
+      <p>ডিপার্টমেন্ট অনুযায়ী ফাইল জমা দিন এবং অ্যাপ্রুভাল ট্র্যাক করুন মাল্টি-লেভেল পর্যায়ে।</p>
+      <a href="apply_bn.html" class="hero-btn">আবেদন শুরু করুন</a>
+    </div>
+  </section>
+
+  <section class="notice-section">
+    <h3>🕎 নোটিস বোর্ড</h3>
+    <div class="notice-box">
+      <ul>
+        <li>📢 আগামী ৩ আগস্ট সার্ভার মেইন্টেনেন্স হবে।</li>
+        <li>🕘 নতুন অফিসার রোল যোগ করা হয়েছে।</li>
+        <li>📌 Bulk Approve Feature এখন চালু!</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="features">
+    <div class="card">
+      <h4>✅ আবেদন</h4>
+      <p>নতুন ফাইল জমা দিন ও সংশলিষ্ট বিভাগ নির্বাচন করুন।</p>
+      <a href="apply_bn.html" class="btn-link">আবেদন করুন</a>
+    </div>
+    <div class="card">
+      <h4>🔍 স্ট্যাটাস চেক</h4>
+      <p>আপনার জমাকৃত ফাইলের বর্তমান স্ট্যাটাস দেখতে পারবেন।</p>
+      <a href="status_bn.html" class="btn-link">স্ট্যাটাস দেখুন</a>
+    </div>
+    <div class="card">
+      <h4>📍 ট্র্যাকিং</h4>
+      <p>অ্যাপ্লিকেশন আইডি দিয়ে ট্র্যাক করুন প্রগ্রেস।</p>
+      <a href="tracking_bn.html" class="btn-link">ট্র্যাক করুন</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 ফাইল এপ্রুভাল সিস্টেম | Developed by Thunder-BOND </p>
+  </footer>
+</body>
+</html>

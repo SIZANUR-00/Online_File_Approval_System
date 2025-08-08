@@ -4,27 +4,120 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Register</title>
-  <link rel="stylesheet" href="style.css">
-
-  
+  <style>
+    body {
+      background: linear-gradient(120deg, #0057a4 0%, #6dd5ed 100%);
+      min-height: 100vh;
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .container {
+      background: #fff;
+      padding: 2.5rem 2rem 2rem 2rem;
+      border-radius: 16px;
+      box-shadow: 0 8px 32px rgba(0,87,164,0.15);
+      max-width: 370px;
+      width: 100%;
+      text-align: center;
+      animation: fadeIn 1s;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-30px);}
+      to { opacity: 1; transform: translateY(0);}
+    }
+    h2 {
+      color: #0057a4;
+      margin-bottom: 1.5rem;
+      font-size: 2rem;
+      letter-spacing: 1px;
+    }
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 1.1rem;
+    }
+    label {
+      text-align: left;
+      color: #0057a4;
+      font-weight: 500;
+      margin-bottom: 0.3rem;
+      font-size: 1rem;
+    }
+    input[type="text"],
+    input[type="email"],
+    input[type="password"],
+    input[type="tel"],
+    select {
+      padding: 0.7rem 1rem;
+      border: 1px solid #bcd6ee;
+      border-radius: 7px;
+      font-size: 1rem;
+      background: #f7fafd;
+      transition: border 0.2s;
+      outline: none;
+    }
+    input:focus, select:focus {
+      border: 1.5px solid #0057a4;
+      background: #fff;
+    }
+    button[type="submit"] {
+      background: linear-gradient(90deg, #0057a4 60%, #6dd5ed 100%);
+      color: #fff;
+      border: none;
+      border-radius: 7px;
+      padding: 0.8rem 0;
+      font-size: 1.1rem;
+      font-weight: 600;
+      cursor: pointer;
+      margin-top: 0.5rem;
+      box-shadow: 0 2px 8px rgba(0,87,164,0.07);
+      transition: background 0.2s, transform 0.1s;
+    }
+    button[type="submit"]:hover {
+      background: linear-gradient(90deg, #0057a4 80%, #3498db 100%);
+      transform: translateY(-2px) scale(1.03);
+    }
+    @media (max-width: 500px) {
+      .container {
+        padding: 1.5rem 0.7rem 1.2rem 0.7rem;
+        max-width: 98vw;
+      }
+      h2 {
+        font-size: 1.4rem;
+      }
+    }
+  </style>
 </head>
 <body>
   <div class="container">
     <h2>Create New Account</h2>
     <form action="backend/register.php" method="POST">
+      <label for="id_number">ID Number</label>
+      <input type="text" id="id_number" name="id_number" required>
+
       <label for="name">Full Name</label>
       <input type="text" id="name" name="name" required>
 
       <label for="email">Email</label>
       <input type="email" id="email" name="email" required>
 
+      <label for="phone">Phone Number</label>
+      <input type="tel" id="phone" name="phone" pattern="[0-9]{10,15}" placeholder="Enter phone number" required>
+
       <label for="password">Password</label>
       <input type="password" id="password" name="password" required>
 
-      <label for="role">Role</label>
-      <select name="role" required>
-        <option value="user">User</option>
-        <option value="officer">Officer</option>
+      <label for="dept">Department</label>
+      <select name="dept" id="dept" required>
+        <option value="">Select Department</option>
+        <option value="HR">HR</option>
+        <option value="Finance">Finance</option>
+        <option value="IT">IT</option>
+        <option value="Admin">Admin</option>
+        <option value="Other">Other</option>
       </select>
 
       <button type="submit">Register</button>

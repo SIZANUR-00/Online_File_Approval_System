@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Employee Dashboard</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Inter', sans-serif;
+    }
+    body {
+      background-color: #f9f9f9;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: #0057a4;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: white;
+      flex-wrap: wrap;
+    }
+
+    .logo {
+      font-size: 1.6rem;
+      font-weight: bold;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 1rem;
+      font-size: 0.95rem;
+    }
+
+    nav a.btn {
+      background-color: #ffce00;
+      color: black;
+      padding: 0.4rem 0.9rem;
+      border-radius: 5px;
+    }
+
+    .dashboard-hero {
+      background-color: #e9f0f7;
+      text-align: center;
+      padding: 3rem 1rem;
+    }
+
+    .dashboard-hero h2 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+    }
+
+    .dashboard-hero p {
+      font-size: 1.1rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .dashboard-cards {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      padding: 2rem 1rem;
+    }
+
+    .card {
+      background-color: #fff;
+      width: 280px;
+      margin: 1rem;
+      padding: 1.5rem;
+      border-radius: 10px;
+      text-align: center;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    }
+
+    .card h3 {
+      margin-bottom: 1rem;
+      color: #0057a4;
+    }
+
+    .card p {
+      margin-bottom: 1rem;
+    }
+
+    .btn-link {
+      background-color: #0057a4;
+      color: white;
+      padding: 0.5rem 1rem;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: 500;
+    }
+
+    footer {
+      background-color: #0057a4;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 3rem;
+    }
+
+    @media (max-width: 768px) {
+      header, .dashboard-cards {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      nav a {
+        margin: 0.5rem 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">👤 Employee Dashboard</div>
+    <nav>
+      <a href="apply.html">New Application</a>
+      <a href="my_applications.html">My Files</a>
+      <a href="notifications.html">Notifications</a>
+      <a href="logout.php" class="btn">Logout</a>
+    </nav>
+  </header>
+
+  <section class="dashboard-hero">
+    <h2>Welcome back, Employee!</h2>
+    <p>You can submit new file movement requests, view your previous applications, and get updates from the approval team.</p>
+  </section>
+  <!-- ...existing code... -->
+
+
+
+<!-- ...existing code... -->
+
+  <section class="dashboard-cards">
+    <div class="card">
+      <h3>📤 Apply for File Movement</h3>
+      <p>Submit a new application and select your department.</p>
+      <a href="apply.html" class="btn-link">Apply Now</a>
+    </div>
+    <!-- Add inside your dashboard-cards section -->
+<div class="card">
+  <h3>🔍 View Tracing</h3>
+  <p>Track the status of your file applications.</p>
+  <a href="status.html" class="btn-link">View Tracing</a>
+</div>
+
+    <div class="card">
+      <h3>📁 My Applications</h3>
+      <p>View your submitted files and their current status.</p>
+      <a href="my_applications.html" class="btn-link">View Files</a>
+    </div>
+
+    <div class="card">
+      <h3>🔔 Notifications</h3>
+      <p>Check updates and actions taken by officers.</p>
+      <a href="notifications.html" class="btn-link">View Notifications</a>
+    </div>
+
+  </section>
+
+  <footer>
+    <p>&copy; 2025 File Approval System | THUNDER-BOND</p>
+  </footer>
+
+</body>
+</html>
